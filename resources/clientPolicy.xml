@@ -1,0 +1,1093 @@
+
+
+
+
+
+
+
+<clientPolicy version="2">
+
+
+<server name="SecureDataAppliance" version="7.0.2.100050" />
+<localDomains>sda70.advantageinc.org</localDomains> 
+<userWhitelist></userWhitelist>
+<defaultDistrict value="0" /> 
+<sendUniversalReader value="1" /> 
+<messageFooterGlobal></messageFooterGlobal>
+<parameterAggressiveDistricts>sda70.advantageinc.org</parameterAggressiveDistricts> 
+<localPolicyLocked value="0" /> 
+<trustedDistricts></trustedDistricts>
+<fallThroughDistrict>sda70.advantageinc.org</fallThroughDistrict>
+<provisionedUserDistrict>sda70.advantageinc.org</provisionedUserDistrict>
+<provisionedUserList>*</provisionedUserList>
+<messageHeaderInternal></messageHeaderInternal> 
+<messageHeaderProvisioned></messageHeaderProvisioned> 
+<messageHeaderInternalAndProvisioned></messageHeaderInternalAndProvisioned> 
+<messageFooter></messageFooter> 
+<parameterRefreshRate negative="3600" positive="86400" /> 
+<policyRefresh refreshIntervalSecs="21600" hardExpirationSecs="86400" /> 
+<keyRefresh reauthIntervalSecs="3600" hardExpirationSecs="43200" /> 
+<strictParameterChecking value="0" /> 
+<keyPurgeTime value="-1" /> 
+<passwordCaching value="1" /> 
+<decryptionSettings value="1" /> 
+<sendZDR value="1" /> 
+<defaultZDM></defaultZDM>
+<zdrTemplate></zdrTemplate>
+<zdr2Template></zdr2Template>
+<msgBodyTemplate></msgBodyTemplate>
+<encryptRules></encryptRules>
+    <secureConversations value="0"/> 
+    <signerKeyPreFetch value="0"/> 
+
+<clientSettings>
+<client name="vsExplorer">
+ <hotmailSupport value="0" /> 
+ <yahooSupport value="0" /> 
+ <owaSupport value="0" /> 
+ <owaURL value="" /> 
+ <squirrelSupport value="0" /> 
+ <squirrelURL value="" /> 
+ </client>
+</clientSettings>
+
+
+
+<PIE districtName="sda70.advantageinc.org" districtSerialNumber="1733736761">
+
+  <CardFormatList>
+    
+    <CardFormat  retainLeading="0" retainTrailing="0" />
+    
+  </CardFormatList>
+</PIE>
+
+
+
+
+
+  
+
+<TokenizationFormats>
+     
+    <Format name="sst-demo" dataType="CC"  protectionType="Stateless" />
+     
+    <Format name="sst-l6t4-demo" dataType="CC"  protectionType="Stateless" />
+     
+    <Format name="sst-new" dataType="CC"  protectionType="Stateless" />
+    
+</TokenizationFormats>
+
+
+
+<StatelessTokenization encryptionIdentity="1734222565.2700617:070101000000Z:sda70.advantageinc.org#1729231339:data:AES-CBC:256::" />
+
+
+
+<tweak enabled="true" relaxConstraints="true" />
+
+<fpe dataLimit="4096" />
+
+<encryptionSettings>
+    <DefaultFPETime value="070101000000Z"/>
+    <DefaultKeySize value="256" />
+    
+    
+    <USSSNFirstFiveOnly>false</USSSNFirstFiveOnly>
+    
+    
+    
+    <CreditCardNumberOptions computeChecksum="false"
+                             retainLeadingDigits="0"/>
+    
+
+
+  
+    <FormatMappings>
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+      
+    
+    </FormatMappings>
+  
+</encryptionSettings>
+
+
+
+
+  
+<encryptionSettingsVersioned>
+  
+    <FormatMappings>
+    
+      
+        
+        
+        
+        
+        
+        
+        
+        
+          
+        
+	        
+	          <FormatMapping formatNameVersioned="fpe-alphanumeric"
+	             
+	                         value="a-zA-Z0-9"
+	             
+	                         inputType="String"
+	                         serverVersion="6.0">
+	            <StringFormatSpec rangeFormat="true" 
+	              unicode="false"
+	              ignoreOutOfRange="true"
+	              algorithm="FFX"/>
+	        
+	      
+	    
+        
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+
+          </FormatMapping>
+      
+    
+      
+        
+        
+        
+        
+        
+        
+        
+        
+          
+        
+	        
+	          <FormatMapping formatNameVersioned="fpe-numeric"
+	             
+	                         value="0123456789"
+	             
+	                         inputType="String"
+	                         serverVersion="6.0">
+	            <StringFormatSpec rangeFormat="true" 
+	              unicode="false"
+	              ignoreOutOfRange="true"
+	              algorithm="FFX"/>
+	        
+	      
+	    
+        
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+
+          </FormatMapping>
+      
+    
+      
+        
+        
+        
+        
+        
+        
+        
+        
+          
+        
+	        
+	          <FormatMapping formatNameVersioned="Ipv4"
+	             
+	                         value="0-9"
+	             
+	                         inputType="String"
+	                         serverVersion="6.0">
+	            <StringFormatSpec rangeFormat="true" 
+	              unicode="false"
+	              ignoreOutOfRange="true"
+	              algorithm="FFX"/>
+	        
+	      
+	    
+        
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+
+          </FormatMapping>
+      
+    
+    </FormatMappings>
+</encryptionSettingsVersioned>
+
+
+
+<encryptionSettingsVersionedV2>
+
+    <FormatMappings>
+		
+		
+		<FormatMapping formatNameVersioned="CC"
+        
+           
+                    
+              
+              inputType="CC"
+              
+              serverVersion="6.9">
+              
+              <CreditCardFormatSpec computeChecksumOption="NONE"
+                                          defaultRetainLeadingDigits="0"
+                                          defaultRetainTrailingDigits="0"
+                                          applyTweak="false"
+                                          
+                                          
+                                            algorithm="FFX"
+                                           />                                        
+                                         
+                    
+                    
+                    
+                                        
+                                         
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="SSN"
+        
+          
+      
+      
+      
+             
+                  
+              
+              inputType="SSN"             
+              serverVersion="6.9">
+              
+              <USSSNFormatSpec USSSNFirstFiveOnly="false" 
+              
+                 algorithm="FFX"
+               /> 
+              
+              
+                         
+          
+      
+      
+      
+      
+          
+      
+     
+      
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="LATAMDATE"
+        
+      
+      
+      
+      
+      
+     
+      
+      
+      
+      
+            
+      
+            
+           
+          value="DD/MM/YYYY" 
+                         inputType="Date"           
+                         serverVersion="6.9">
+                                          
+           <DateFormatSpec minYear="1900"
+                           maxYear="2100" dateType="DateTimeStringOracle"     
+                           
+                             algorithm="FFX"
+                            />           
+          
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="fph-ascii"
+        
+          
+      
+      
+      
+          
+      
+      
+      
+      
+            
+           
+          value="@._+,:*/0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+          inputType="String"
+          serverVersion="6.6">
+          
+          <StringFormatSpec rangeFormat="true"
+                            unicode="false"
+                            ignoreOutOfRange="true"
+                            
+                               algorithm="FPH"
+                             />  
+          
+          
+      
+     
+      
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="CCExpiration"
+        
+      
+      
+      
+      
+      
+     
+      
+      
+      
+      
+            
+      
+            
+           
+          value="MM/YYYY" 
+                         inputType="Date"           
+                         serverVersion="6.9">
+                                          
+           <DateFormatSpec minYear="1900"
+                           maxYear="2100" dateType="DateTimeStringOracle"     
+                           
+                             algorithm="FFX"
+                            />           
+          
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="sst-demo"
+        
+           
+                    
+              
+              inputType="CC"
+              
+                protectionType="Stateless-Tokenization-2"
+              
+              serverVersion="6.3">
+              
+              <CreditCardFormatSpec computeChecksumOption="NONE"
+                                          defaultRetainLeadingDigits="0"
+                                          defaultRetainTrailingDigits="0"
+                                          applyTweak="true"
+                                          
+                                           />                                        
+                                         
+                    
+                    
+                    
+                                        
+                    
+                      <StatelessTokenizationV2 tokenizeIdentity="1736211682.226648:070101000000Z:sda70.advantageinc.org#1729231339:data:FFX:256::"
+                                             authIdentity="demo@voltage.com"
+                                              />
+                                         
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="sst-l6t4-demo"
+        
+           
+                    
+              
+              inputType="CC"
+              
+                protectionType="Stateless-Tokenization-2"
+              
+              serverVersion="6.3">
+              
+              <CreditCardFormatSpec computeChecksumOption="NONE"
+                                          defaultRetainLeadingDigits="6"
+                                          defaultRetainTrailingDigits="4"
+                                          applyTweak="true"
+                                          
+                                           />                                        
+                                         
+                    
+                    
+                    
+                                        
+                    
+                      <StatelessTokenizationV2 tokenizeIdentity="1736408402.6255689:070101000000Z:sda70.advantageinc.org#1729231339:data:FFX:256::"
+                                             authIdentity="demo@voltage.com"
+                                              />
+                                         
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="FPE_Number"
+        
+      
+      
+      
+      
+      
+     
+      
+      
+      
+      
+            
+             
+            inputType="Number"
+            serverVersion="6.9">
+                                            
+            <NumberFormatSpec minValue="10000"
+                              maxValue="9999999"          
+            
+               algorithm="FFX"
+             />           
+          
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="Adhar_Card_FPE"
+        
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+            
+           
+          value="????DDDDDDDD" 
+          inputType="String"
+          serverVersion="6.9">
+                         
+          <StringFormatSpec rangeFormat="false"
+          
+             algorithm="FFX"
+           />  
+          
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="SDM-DATE-1"
+        
+      
+      
+      
+      
+      
+     
+      
+      
+      
+      
+            
+      
+            
+           
+          value="MM/DD/YYYY" 
+                         inputType="Date"           
+                         serverVersion="6.9">
+                                          
+           <DateFormatSpec minYear="1980"
+                           maxYear="2025" dateType="DateTimeStringOracle"     
+                           
+                             algorithm="FFX"
+                            />           
+          
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="SDM-DATE-2"
+        
+      
+      
+      
+      
+      
+     
+      
+      
+      
+      
+            
+      
+            
+           
+          value="YYYY-MM-DD" 
+                         inputType="Date"           
+                         serverVersion="6.9">
+                                          
+           <DateFormatSpec minYear="1980"
+                           maxYear="2025" dateType="DateTimeStringOracle"     
+                           
+                             algorithm="FFX"
+                            />           
+          
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="SDM-DATE-3"
+        
+      
+      
+      
+      
+      
+     
+      
+      
+      
+      
+            
+      
+            
+           
+          value="YYYY-MM-DD HH24:MI:SS" 
+                         inputType="Date"           
+                         serverVersion="6.9">
+                                          
+           <DateFormatSpec minYear="1980"
+                           maxYear="2025" dateType="DateTimeStringOracle"     
+                           
+                             algorithm="FFX"
+                            />           
+          
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="PAT_ID"
+        
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+            
+           
+          value="DDDDDDD" 
+          inputType="String"
+          serverVersion="6.9">
+                         
+          <StringFormatSpec rangeFormat="false"
+          
+             algorithm="FFX"
+           />  
+          
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="sst-new"
+        
+           
+                    
+              
+              inputType="CC"
+              
+                protectionType="Stateless-Tokenization-2"
+              
+              serverVersion="6.3">
+              
+              <CreditCardFormatSpec computeChecksumOption="NONE"
+                                          defaultRetainLeadingDigits="0"
+                                          defaultRetainTrailingDigits="0"
+                                          applyTweak="true"
+                                          
+                                           />                                        
+                                         
+                    
+                    
+                    
+                                        
+                    
+                      <StatelessTokenizationV2 tokenizeIdentity="1747044126.672189:070101000000Z:sda70.advantageinc.org#1729231339:data:FFX:256::"
+                                             authIdentity="demo@voltage.com"
+                                              />
+                                         
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="Decimal"
+        
+      
+      
+      
+      
+      
+     
+      
+      
+      
+      
+            
+             
+            inputType="Number"
+            serverVersion="6.9">
+                                            
+            <NumberFormatSpec minValue="1000.00"
+                              maxValue="99999.00"          
+            
+               algorithm="FFX"
+             />           
+          
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="Malaysia MyKAD"
+        
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+            
+           
+          value="DDDDDD-DD-???D" 
+          inputType="String"
+          serverVersion="6.9">
+                         
+          <StringFormatSpec rangeFormat="false"
+          
+             algorithm="FFX"
+           />  
+          
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+		
+		<FormatMapping formatNameVersioned="KBTG_CC"
+        
+           
+                    
+              
+              inputType="CC"
+              
+              serverVersion="6.9">
+              
+              <CreditCardFormatSpec computeChecksumOption="NONE"
+                                          defaultRetainLeadingDigits="9"
+                                          defaultRetainTrailingDigits="1"
+                                          applyTweak="true"
+                                          
+                                          
+                                            algorithm="FFX"
+                                           />                                        
+                                         
+                    
+                    
+                    
+                                        
+                                         
+          
+      
+      
+      
+          
+      
+      
+      
+      
+          
+      
+     
+      
+          
+      
+      
+      
+      
+            
+      
+         		             
+        
+            <MaskInfo showLeading="0"
+                      showTrailing="4"
+                      maskCharacter="X"
+                      highestAccessLevel="true"/>
+        
+        
+        
+        
+	      </FormatMapping>	        
+		
+	
+	</FormatMappings>
+
+</encryptionSettingsVersionedV2>
+
+
+</clientPolicy>
